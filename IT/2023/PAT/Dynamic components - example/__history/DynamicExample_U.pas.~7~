@@ -1,0 +1,59 @@
+unit DynamicExample_U;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.ExtCtrls;
+
+type
+  TForm2 = class(TForm)
+    rgbComponents: TRadioGroup;
+    procedure rgbComponentsClick(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Form2: TForm2;
+  lblDynamic: TLabel;
+  btnDynamic: TButton;
+  imgDynamic: TImage;
+
+implementation
+
+{$R *.dfm}
+
+procedure TForm2.rgbComponentsClick(Sender: TObject);
+begin
+  if rgbComponents.ItemIndex = 0 then
+  begin
+    lblDynamic := TLabel.Create(self);
+    lblDynamic.Parent := self;
+    lblDynamic.Top := 50;
+    lblDynamic.Left := 250;
+    lblDynamic.Width := 100;
+    lblDynamic.Height := 20;
+    lblDynamic.Caption := 'My message';
+    lblDynamic.Font.Color := clBlue;
+    lblDynamic.Font.Size := 16;
+  end;
+    if rgbComponents.ItemIndex = 1 then
+  begin
+    btnDynamic := TButton.Create(self);
+    btnDynamic.Parent := self;
+    btnDynamic.Top := 100;
+    btnDynamic.Left := 250;
+    btnDynamic.Width := 100;
+    btnDynamic.Height := 40;
+    btnDynamic.Caption := 'My button';
+    btnDynamic.Color := clRed;
+    btnDynamic.Font.Size := 16;
+  end;
+
+end;
+
+end.
