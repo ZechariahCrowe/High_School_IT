@@ -1,0 +1,56 @@
+// Your name and surname
+unit frmT3_u;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.ExtCtrls, Math,
+  Vcl.Samples.Spin;
+
+type
+  TfrmT3 = class(TForm)
+    Panel1: TPanel;
+    btnQ2Calculate: TButton;
+    shpCircle: TShape;
+    memOutput: TMemo;
+    Label1: TLabel;
+    Panel2: TPanel;
+    edtName: TEdit;
+    Label2: TLabel;
+    Label3: TLabel;
+    rgpTitle: TRadioGroup;
+    btnQ1Display: TButton;
+    pnlOutput: TPanel;
+    Label4: TLabel;
+    edtSurname: TEdit;
+    Label5: TLabel;
+    sedAge: TSpinEdit;
+    procedure btnQ2CalculateClick(Sender: TObject);
+    procedure btnQ1DisplayClick(Sender: TObject);
+
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  frmT3: TfrmT3;
+
+implementation
+
+{$R *.dfm}
+
+procedure TfrmT3.btnQ1DisplayClick(Sender: TObject);
+begin
+  // Question 1 - Vaccine registration
+end;
+
+procedure TfrmT3.btnQ2CalculateClick(Sender: TObject);
+begin
+  // Question 2 - Circumference
+end;
+
+
+end.

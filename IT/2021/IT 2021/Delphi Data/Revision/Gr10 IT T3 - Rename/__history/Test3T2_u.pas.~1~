@@ -1,0 +1,104 @@
+// Your name and surname
+unit Test3T2_u;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.ExtCtrls, Math,
+  Vcl.Samples.Spin, jpeg;
+
+type
+  TfrmT3 = class(TForm)
+    Panel2: TPanel;
+    edtNameSurname: TEdit;
+    Label2: TLabel;
+    rgpTitle: TRadioGroup;
+    btnQ1Display: TButton;
+    pnlOutput: TPanel;
+    Label4: TLabel;
+    Label5: TLabel;
+    spnAge: TSpinEdit;
+    Panel1: TPanel;
+    Label1: TLabel;
+    btnQ2Guess: TButton;
+    lblNumGuess: TLabel;
+    Label7: TLabel;
+    Label8: TLabel;
+    lblMessage: TLabel;
+    imgEmoji: TImage;
+    btnGenerate: TButton;
+    GroupBox1: TGroupBox;
+    spnGuess: TSpinEdit;
+    procedure btnQ2GuessClick(Sender: TObject);
+    procedure btnQ1DisplayClick(Sender: TObject);
+    procedure btnGenerateClick(Sender: TObject);
+
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  frmT3: TfrmT3;
+  iNumGuesses: integer = 0;
+  iRandom: integer; // 1
+
+implementation
+
+{$R *.dfm}
+
+procedure TfrmT3.btnQ1DisplayClick(Sender: TObject); // 11
+var
+  sNameSurname, sMessage, sTitle: string; // 1 verklaar string veranderlikes
+  iAge: integer; // 1 en integer
+begin
+  sNameSurname := edtNameSurname.Text; // 1
+
+  sTitle := rgpTitle.Items[rgpTitle.ItemIndex]; // 2 lees radiogroup in
+  iAge := spnAge.Value; // 1 lees spinedit
+  pnlOutput.Caption := 'Welcome ' + sTitle + ' ' + sNameSurname;
+  // 1 display, 1 compile
+  if iAge >= 60 then // 2
+    pnlOutput.Caption := pnlOutput.Caption + ', you qualify to register.';
+  // 1 boodskap
+end;
+
+procedure TfrmT3.btnGenerateClick(Sender: TObject);
+begin
+  // Code provided - do not change
+  btnGenerate.Enabled := false;
+
+  // Add your code here
+  iRandom := random(30 - 20 + 1) + 20; // 2
+end;
+
+procedure TfrmT3.btnQ2GuessClick(Sender: TObject);
+var
+  iGuess: integer;
+begin
+  // Question 2 - Guessing game
+  // 2.2.1
+  inc(iNumGuesses); // 1
+  lblNumGuess.Caption := IntToStr(iNumGuesses); // 2
+
+  // 2.2.2
+  iGuess := spnGuess.Value; // 1
+  if iRandom > iGuess then // 1
+  begin
+    lblMessage.Caption := 'Too small'; // 1
+  end;
+  if iRandom < iGuess then // 1
+  begin
+    lblMessage.Caption := 'Too large'; // 1
+  end;
+  if iRandom = iGuess then // 1
+  begin
+    lblMessage.Caption := 'YES!!!'; // 1
+    imgEmoticon.Picture.LoadFromFile('Winner.jpg'); // 1
+  end;
+end;
+
+end.
