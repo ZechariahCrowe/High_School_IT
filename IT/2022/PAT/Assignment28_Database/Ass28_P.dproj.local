@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2021/08/12 08:41:29.000.877,=C:\Users\21crowze\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2022/04/28 09:10:36.000.017,=C:\Users\21crowze\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2022/04/28 09:11:21.000.638,C:\Users\21crowze\Documents\Embarcadero\Studio\Projects\Unit1.pas=E:\IT\2022\PAT\Assignment28_Database\Ass28_U.pas</Transaction>
+    <Transaction>2022/04/28 09:11:21.000.638,C:\Users\21crowze\Documents\Embarcadero\Studio\Projects\Unit1.dfm=E:\IT\2022\PAT\Assignment28_Database\Ass28_U.dfm</Transaction>
+    <Transaction>2022/04/28 09:11:28.000.964,C:\Users\21crowze\Documents\Embarcadero\Studio\Projects\Project1.dproj=E:\IT\2022\PAT\Assignment28_Database\Ass28_P.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

@@ -1,0 +1,67 @@
+unit Ass28_U;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, ADODB, Data.DB, Vcl.StdCtrls,
+  Vcl.ComCtrls, Vcl.Grids, Vcl.DBGrids;
+
+type
+  TForm1 = class(TForm)
+    dbgLearners: TDBGrid;
+    RedOutput: TRichEdit;
+    btn1: TButton;
+    btn2: TButton;
+    Button3: TButton;
+    btn3: TButton;
+    Button5: TButton;
+    procedure FormCreate(Sender: TObject);
+  private
+    { Private declarations }
+    procedure connect;
+  public
+    { Public declarations }
+  end;
+
+var
+  Form1: TForm1;
+  tblLearners: TADOTable;
+  dscLearners: TDataSource;
+  dbConnect: TADOConnection;
+
+implementation
+
+{$R *.dfm}
+{ TForm1 }
+
+procedure TForm1.connect;
+begin
+  dbConnect := TADOConnection.Create(self);
+  dbConnect.Connected := false;
+  dbConnect.LoginPrompt := false;
+  dbConnect.Close;
+  dbConnect.ConnectionString := 'Provider=Microsoft.Jet.OLEDB.4.0;Data Source ='
+    + ExtractFilePath(ParamStr(0)) + 'Learners_DB.mdb' +
+    '; Persist Security Info = False';
+  dbConnect.Open;
+  tblLearners := TADOTable.Create(self);
+  tblLearners.Connection := dbConnect;
+  tblLearners.TableName := 'tblLearners';
+  // (Go back to access and check the name of your table)
+  tblLearners.Open;
+
+  dscLearners := TDataSource.Create(self);
+dscLearners.DataSet := tblLearners;
+dbgLearners.DataSource := dscLearners;
+
+
+end;
+
+procedure TForm1.FormCreate(Sender: TObject);
+begin
+ Connect;
+end;
+
+end.

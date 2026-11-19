@@ -1,0 +1,85 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 445
+  ClientWidth = 571
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  OnCreate = FormCreate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object dbgLearners: TDBGrid
+    Left = 8
+    Top = 8
+    Width = 545
+    Height = 194
+    TabOrder = 0
+    TitleFont.Charset = DEFAULT_CHARSET
+    TitleFont.Color = clWindowText
+    TitleFont.Height = -11
+    TitleFont.Name = 'Tahoma'
+    TitleFont.Style = []
+  end
+  object RedOutput: TRichEdit
+    Left = 8
+    Top = 224
+    Width = 249
+    Height = 213
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -11
+    Font.Name = 'Tahoma'
+    Font.Style = []
+    Lines.Strings = (
+      'RedOutput')
+    ParentFont = False
+    TabOrder = 1
+    Zoom = 100
+  end
+  object btn1: TButton
+    Left = 360
+    Top = 222
+    Width = 75
+    Height = 25
+    Caption = 'btn1'
+    TabOrder = 2
+  end
+  object btn2: TButton
+    Left = 360
+    Top = 272
+    Width = 75
+    Height = 25
+    Caption = 'btn2'
+    TabOrder = 3
+  end
+  object Button3: TButton
+    Left = 360
+    Top = 368
+    Width = 75
+    Height = 25
+    Caption = 'Button3'
+    TabOrder = 4
+  end
+  object btn3: TButton
+    Left = 360
+    Top = 321
+    Width = 75
+    Height = 25
+    Caption = 'btn3'
+    TabOrder = 5
+  end
+  object Button5: TButton
+    Left = 360
+    Top = 412
+    Width = 75
+    Height = 25
+    Caption = 'Button5'
+    TabOrder = 6
+  end
+end

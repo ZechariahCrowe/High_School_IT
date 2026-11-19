@@ -1,0 +1,33 @@
+Information :
+Get information from registration tab on delphi
+Save infromation on text file 
+Use the process button to sort the information into the database
+1 to many relationshop = ?
+
+Rock paper scissors :
+
+Randomly generated :  
+iNum := random(3-1+1)+1;
+iNum2 := random(3-1+1)+1;
+
+use case statement 
+1st
+case iNum then 
+begin
+ 1 :
+    sChoose := Rock;
+ 2 :
+    sChoose := Paper;
+ 3 : 
+    sChoose := Scissors;
+end;
+2nd
+case iNum2 then :
+begin
+ 1 :
+    sChoose2 := Rock;
+ 2 :
+    sChoose2 := Paper;
+ 3 : 
+    sChoose2 := Scissors;
+end;

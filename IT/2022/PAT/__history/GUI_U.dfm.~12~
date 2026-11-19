@@ -1,0 +1,535 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 532
+  ClientWidth = 767
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poDesigned
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pgcGUI: TPageControl
+    Left = 8
+    Top = 0
+    Width = 751
+    Height = 524
+    ActivePage = TabSheet1
+    TabOrder = 0
+    object TabSheet1: TTabSheet
+      Caption = 'Home Page'
+      object tblHomePage: TLabel
+        Left = 280
+        Top = 80
+        Width = 63
+        Height = 13
+        Caption = 'tblHomePage'
+      end
+      object tblUser: TLabel
+        Left = 186
+        Top = 144
+        Width = 34
+        Height = 13
+        Caption = 'tblUser'
+      end
+      object tblPass: TLabel
+        Left = 186
+        Top = 245
+        Width = 34
+        Height = 13
+        Caption = 'tblPass'
+      end
+      object tblRegister: TLabel
+        Left = 600
+        Top = 224
+        Width = 52
+        Height = 13
+        Caption = 'tblRegister'
+      end
+      object imgHome: TImage
+        Left = 3
+        Top = 3
+        Width = 737
+        Height = 490
+        Picture.Data = {
+          0954506E67496D61676589504E470D0A1A0A0000000D494844520000011C0000
+          00B1080300000021DFF25600000087504C5445000000FEFEFEFFFFFFC4C4C48B
+          8B8B636363F9F9F9737373808080F5F5F5B4B4B4D0D0D08989899C9C9CFBFBFB
+          E9E9E9DBDBDB2121215C5C5CDDDDDD4444443C3C3C4E4E4EA9A9A9535353BDBD
+          BDDCDCDC272727232323EEEEEE6767670C0C0C3535352E2E2E151515CACACA7A
+          7A7A1B1B1B939393A3A3A3B7B7B74747470B0B0B6E6E6EADAEAD83CFC2B20000
+          0ECB4944415478DAED9C695B1A491786ABA0D91B0404443111884BD4F9FFBF64
+          C6644C5434E22EA0A08220FDD672AABA30A1DE197AC47C38CF956BE88D5EEE3E
+          6B150E25A8A9A2EF7D03BF95D6C8F10ED9E3FF1E8E77F610CE842AD1A1471EB3
+          C38724A1DEC21EC231B51A1D10C6E731C95710CEA42A31F272CC1776CE938F6D
+          74AB09D5E384C59B3DC2A20EA91F221C9B108E4508C722846311C2B108E15884
+          702C423816211C8B108E4508C722846311C2B108E15884702C423816211C8B10
+          8E4508C722846311C2B108E15884702C423816211C8B108E4508C722846311C2
+          B108E15884702C423816211C8B108E4508C722846311C2B108E15884702C4238
+          16211C8B108E4508C722846311C2B108E15884702C423816211C8B108E4508C7
+          22846311C2B108E158F42E708A4BCDF63CAEB37EB47618E4FBB3C2A9FF8085D0
+          4FBB964E8C95B56E972C5FB285F1506F4B8F0689C2F14FDF2BC5CFE5EE166CD8
+          68F83B57F4F1DBC353FEE144D961BBDF271EC559FBCB58FF787F4FE8CB7BC089
+          3F4FDFF568AC54CF4672A176005B764FBBC4A389956FAFBFF7795F7E3A296956
+          95877BBD4F7FDB3F6CE36F52BC7D750AE3B052FA8878842E9DBF039CD49337ED
+          84E1A1B15ABC1B890369F152DEF3AD47F8065A1BBDB69DCDEFF24837DF10EBD9
+          7BE2A973665BFAB0B0270F8B0CD437FC6BA7BA0A4DF882CAEBC075E709A7DE20
+          D3E0A4174D3F2F5D53F92CEBF285338B935FA43F597C6C288FF4166FF8E7E77D
+          7D059AE9F887C16BA1A58B9FDE10AD2B370382FCF942A379C3893F4F6143E8CE
+          9FE66ABE231F856C4338583F19019D09F7F33982993863B9C259722BD15A6C8B
+          1D4EB1B97D307A058701935A7D6AAB97E07D3821336A4638D3BDCA73863175D2
+          D209D9FD02BE52F9B27DC497BC8D7D703492EC89A38A396E6AF5C3FA8F817618
+          52EC89154AC3238F194E3D74AACEF8A12976547E90F4C3A4F952B770DF033821
+          38193FF2E966AE70E0D67F75BE74E9F94ABD67160DC1C468C539DA92217829FF
+          85C0B670837F6E822FD43A6DB93DDA2724D91708E26BCD9E47933D16BAE4E95F
+          48A627F6241E76CE78C0F68CA7883D315E529B47437587ECD0B9C29136FF8BB3
+          79CC59EAA7CA71587C545136E71EFFB1E7F10336FE5EBAF6F7133FC2462B4772
+          815954ED82D3A7B1DA018BEEE9D2B752479C937D79B5299D6FF3EBEADDCA997B
+          2BB627EAFC8B87E1EED6377D6A89D7B8CEBCE04CF52A42C3C3DA6D0FEE90C547
+          B85BFEF6962F3DB9B17EDB951BCBD93DF6B1D095D1E5E3957C1CFE2CD2E068ED
+          60B7B57097FA4EF26D0A5F2EB46416E20F1C73C2FC52DCC5408A08BF74F65E07
+          651D8BE60067BBD933D63CF34C95D031DCBE8CACDC5C88CCA89F846150B69139
+          92588C2D3558BD72402088A41FF4B17291E65421F3F154EECAB65484678189FB
+          10B898BA17F9029881E65AA4DC52F17A22DBBD359C7CC94F0069F75A182DCD75
+          AAEC23BC4FCA57F0F69C9586BE5B9650C59BA46EEC5ADB819361A132F2228FA8
+          1DA8F8B4F955E72A55DFAC1F8A755602C9842F8C41FB905FE9A93C1F4BB133AB
+          FDAFD2DD1BC331545CBA93794484512178CBCC162287CA5C782617EE432BBD36
+          29DCB377CAAE1C73AFFDDA6F7D3F2F2B635E016DFF2D6D22B3B227B6B98F2A45
+          C152AC7CE4FB102B96412B17F2722C4CB194459BCA74668BC9C1E044F80B865C
+          EDA82256D540C298E16EDDE88DCCC1B47CC612725F1A9BA817019F57BC12CCE0
+          49549486AAC97733C9920778659546ED07459082A12B68EA2C5CCF1B0E4FC2EA
+          F2C20A84542A13353044DB58BC5D3F1709886F34FC471FC1DEF56A572E72A885
+          0759E7789FC483CB04C7FD0796F8D34BAC328C49E9502F1DAD704BD5EDCDE457
+          81E0E86CC9CE920EA9510888ABF2AD43C9C65E396467EE02CA589CA14F814393
+          F9455805593F907129B6C0338DEC25F89721E7F1F21AD21175F2E1285FE8B42B
+          AD814E784C3BCDAEBA41E85EE608477730EC34BE57438212F5CAC6E900723229
+          3C8BB4CB22F3C753A236125D42F3BB97E7A3E9340F632AA555BC53BD879D11C0
+          B2D3ACF5DA70F988F8EF70F7CFEA1954DFE0680B1ACE4C1D56203846B9235D44
+          488782D513526BCA30C28CA87C25DAA4D513E53D4EF68AE8682242964C2FBC9A
+          267A8FB4297925EE3F605DCC4D72E3AE6FB85CEBFBDB5F615D3A5AAE3F783FB7
+          D265D64415AAD229C9DF90E2ADCEE42289F1ECADF69BF5B1B4169589207C812F
+          F1840F6540BE01398F83ADBE343DF36E1800A822441141749FAF2AAAF9C2596C
+          FB70FC57A342412C11251D08BDCC88C49DB27E2A7C64261408A13451243DD217
+          9B78932A4EA49A4FE62312496C61344E899C57193755B4D277E0262F54CD04C3
+          267E8D3CDB985710382A3790C90A5D238BC4BB444655FEB8C22C68E5B13DD175
+          AA274C0FC90B89CB0CCFCB5B033333BBFA501A090B2E4371B5DCD21E817E4B3F
+          09B30E3524242B626988E28C4B33F50F41E0ACDEEA57479DD2292CAE75009938
+          359060E5200417D8E27872BC50593EDC87DCA9C67E20D244FB9085A83E82C721
+          A8B3F57759310055841C4833DA87C931A6B9C0A935A88693BE535B553AE5C640
+          22D05ADCEA52059E478DF68A18CC7A7557ACC9B8A58A6D9989B921B1B8CE0784
+          BD88322EFEB42ACF39497EA130297ED56D2E0F67B5968ED7E9EC31994541E014
+          6FF56093519F575B3D08C2B9C2CDD29E2E6264785D6D7AD4330A6A88C789149F
+          C5C89D4B3F82A2A4FC287BEEF83759CDD154826479D12BC73E65BF053EB4F340
+          527BBACDE599DC0F382C18CDF68041E0C8E42C4FE36772D516B17E409B0B1FE5
+          E61858C17BDD557D26FF001F543860880B321F642B56EF892C2486EE65E41283
+          F8CA878C2907D5E6B24C6ED460338F220781A33A4CE3E9883F6A2CB227D4B3FC
+          F67800A14EF1EE1112BD486F6012644BE62768C6E58C818C2962BC5D9701E086
+          BC55D375901150A04274178F54B1357BC0090807EC5A9CC69F8F51F52F4F28EA
+          6E59261766CE23B3CAF462AC060620624F266E39F40E05B0581157120DBD701C
+          5A091D2BAB9C300C486F951FFED4C5EC83A4C1E0E854C94EB3A8BB5E150AC44D
+          897C235E7EFD8E3D2BEFC9193C024948D7C4CA33E438994C366074BCA20167E2
+          C1453CB5040B9D9DF15E54139B895DFB992234FBCC731038AAC3E4AFBEA4F381
+          1A9F11AF5FD43CA21FA8F4D88D8BC756A3117CCC252B2735B55346851530AE3B
+          0D99B1BC9DBFD439C59785299AF45881775D48C25459028AA69E1E2C987DEA21
+          209C25E3FDE84CAED3A9B07659D9F2175D1BB13A4E4493EA2514D3ACC75E1C39
+          FD72A334527617FF78583F5FF1F6C96EFF22E291CC65751FAEC4D23DFFB23445
+          31BAA5472C98778642A9D831673B39B64D1DB74566571038C6F8BEE1D82A14F0
+          800B6338DC6B8ABDBE22961E2446FDEDE771ABB5F3D4C94C2F41EA83484FBEF7
+          74F67228E6B984738AEE7CB2B323C2FA36BED309387A6AEC1DE018D9D2989156
+          ED22EFB92BD7FC558ABDA56B3E7BC94770C81A8D7CFB9797CA392F8F6BED2B5E
+          94F355D174EBF108790B2C84554F5E194E9089F28070FC110B6ABC2128EB4420
+          2D0E7ADC1FB8BDE4C7CFCF994C23D0CDB25A8F8E46375E6FED88D9D570A229E7
+          53C1A51B987B50DB661AE2FA6FE0F84DB9C8D513C86839722C6A5CB6EC66679E
+          ADFEA58AA5DEB16853CCD960CA804125E0C461F824D80F5082C1F9A007F74551
+          36814C66E78FA7AE9BEF7702248CE9CADDBB9C811EB161F912267012044CDA9F
+          F79A3F9C843F57EFA99E5C8DDBCABA74FBA8DC780B30521BDD87F1782001090E
+          3058B6F3550DF1C3A0D73BC0D173E213338A39B729E6A482E5897FACDC4ACB69
+          F2056EA9306DB3DEBE5537B6FD5780730781A3DAEF49DF16554C2C547968CE05
+          0E537D94F9D125DC52A1CD8D0C54229BF9270481E1406EE0E7F0A71CC9F65792
+          ACB4DE24CA4C572E3D6CF7556FE1262F546B6576ECF38503ED3721C654308333
+          6E5FCD978C2FD95BB066458F2F4EFE066F8E70F488859C9DFB0DE486B917E516
+          0E996FC3247534880D0780A3472CE46F1A7E0BF15FEC705752F5E98C3FAF080E
+          47FFBC2BD0B0C07FAD321D5F1A53D246349C2B1CD67E537326E47751FDD09F99
+          08169103C0614D39357FD3F03B49FFDC2250440E00877598720038130A3268F2
+          36DAFC213A2F39CCFF0E7064E224E997F9D4C2FF5245E752D0A97F9FFD1C01E0
+          B08C4089B779F5FB04E349E5699B7801E61E02C159B960BD67D2FE73B255DD90
+          D6139636275269FCC38B1644D150F967BD49BCD8244192C5EC7036AEBA95F6AF
+          3DAA762A8BC26288E8A1B8F4A3F18720B9E738219DAD3DB53A4EE839C93CBBA3
+          17921CFB93949B63DF336AF76986D1F58CE996782A36E8177F0DB7FAC3739667
+          9B0A0E06A776B1F2F2EB5B227FECC5AB7B64BBD319145438CC77CCF9A33F4E33
+          E9EFFE9FA72D5FFADD73ED8CAC7F0FC55C6D72857B63907CE99AFF5CAC7FEDB7
+          2BB58B215D3EFF302D27C5E9C28C73C181E0546FA605E27CEACA711E62E34FE7
+          4535495CE9156E7DFB2EDFB9A6376EDE8E2682FACE313140A63CFFAF6B4A5D9A
+          3D235B9786AB7C3A7FF5C737AF5470DE03CE742D3E77891B7B5E18F4745B9172
+          962EFD9F3A6497AE0B8739C527DF49855F8CA1859CB768546EF162C4B78A941B
+          1F0F5F7A8631C4A3C54629F446C3236F006753615826AA38DCBA28DF3CAEAA29
+          0737BCE8349F54D7531F2E7C897EF2734A2E71A983118F6C8651AD0FE2DF3E9F
+          7CBCF36BCEDAA85D6E381FFEED64C6BBC1A95E16E578FA764339CFEE61FAAAFA
+          227F06C9C36F7F60B8C627726046EBDA7DD4ACB74D17DA693250E5AB4ADFF7C9
+          CFC34003366F06A73C2589BB4978B8E585DE8B8CC751AF4F726E3F271F24DBA6
+          A47AB6E07A0DBE96F658811F0FA7E45078DE1B7613E6D9C60B9EEEF8D3431E8A
+          169F136AD83C91BCC9FCDFA1BE52FC68FE70AAA7BFDE1E8F4055580E27CF7956
+          89F7B7782E8A6CC0DF69C4099FFB1C96C543C7FB3CF6549E32F26CE5D059BC6F
+          9E8D0E63DAA8E2058E73B713B9814332C90E81C538E99329F7B33CB3D3E1FF91
+          C022846311C2B108E15884702C423816211C8B108E4508C722846311C2B108E1
+          5884702C423816211C8B108E4508C722846311C2B108E15884702C423816211C
+          8B108E4508C722846311C2B108E15884702C423816211C8B108E4508C7228463
+          11C2B108E15884702C423816211C8B108E4508C722846311C2B108E15884702C
+          423816211C8B108E4508C722846311C2B108E15884702C423816211C8B108E45
+          08C722846311C2B108E158F43F5AD88C0CBDDD1DA90000000049454E44AE4260
+          82}
+        Stretch = True
+      end
+      object btnNext: TButton
+        Left = 624
+        Top = 424
+        Width = 75
+        Height = 25
+        Caption = 'btnNext'
+        TabOrder = 0
+      end
+      object edtUsername: TEdit
+        Left = 186
+        Top = 99
+        Width = 313
+        Height = 21
+        Color = clGrayText
+        TabOrder = 1
+        Text = 'edtUsername'
+      end
+      object edtPassword: TEdit
+        Left = 186
+        Top = 200
+        Width = 313
+        Height = 21
+        Color = clGrayText
+        TabOrder = 2
+        Text = 'edtPassword'
+      end
+      object RadioGroup1: TRadioGroup
+        Left = 158
+        Top = 360
+        Width = 403
+        Height = 105
+        Caption = 'RadioGroup1'
+        Columns = 2
+        DoubleBuffered = False
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBtnHighlight
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        Items.Strings = (
+          'Competitor'
+          'Worker')
+        ParentDoubleBuffered = False
+        ParentFont = False
+        TabOrder = 3
+      end
+    end
+    object TabSheet2: TTabSheet
+      Caption = 'Spectator'
+      ImageIndex = 1
+      object tblSpectator: TLabel
+        Left = 320
+        Top = 16
+        Width = 59
+        Height = 13
+        Caption = 'tblSpectator'
+      end
+      object tblScore: TLabel
+        Left = 40
+        Top = 40
+        Width = 39
+        Height = 13
+        Caption = 'tblScore'
+      end
+      object tblComp: TLabel
+        Left = 40
+        Top = 248
+        Width = 39
+        Height = 13
+        Caption = 'tblComp'
+      end
+      object tdgScores: TDBGrid
+        Left = 27
+        Top = 64
+        Width = 678
+        Height = 145
+        TabOrder = 0
+        TitleFont.Charset = DEFAULT_CHARSET
+        TitleFont.Color = clWindowText
+        TitleFont.Height = -11
+        TitleFont.Name = 'Tahoma'
+        TitleFont.Style = []
+      end
+      object tdgComp: TDBGrid
+        Left = 27
+        Top = 272
+        Width = 678
+        Height = 145
+        TabOrder = 1
+        TitleFont.Charset = DEFAULT_CHARSET
+        TitleFont.Color = clWindowText
+        TitleFont.Height = -11
+        TitleFont.Name = 'Tahoma'
+        TitleFont.Style = []
+      end
+      object btnShowComp: TButton
+        Left = 320
+        Top = 423
+        Width = 75
+        Height = 25
+        Caption = 'btnShowComp'
+        TabOrder = 2
+      end
+      object btnShowScore: TButton
+        Left = 320
+        Top = 215
+        Width = 75
+        Height = 25
+        Caption = 'btnShowScore'
+        TabOrder = 3
+      end
+      object btnSpecHome: TButton
+        Left = 600
+        Top = 423
+        Width = 75
+        Height = 25
+        Caption = 'btnSpecHome'
+        TabOrder = 4
+      end
+    end
+    object TabSheet3: TTabSheet
+      Caption = 'Register'
+      ImageIndex = 2
+      object tblRegist: TLabel
+        Left = 305
+        Top = 16
+        Width = 52
+        Height = 13
+        Caption = 'tblRegister'
+      end
+      object edtName: TEdit
+        Left = 280
+        Top = 64
+        Width = 121
+        Height = 21
+        TabOrder = 0
+        Text = 'edtName'
+      end
+      object edtSurname: TEdit
+        Left = 280
+        Top = 112
+        Width = 121
+        Height = 21
+        TabOrder = 1
+        Text = 'edtSurname'
+      end
+      object edtStageName: TEdit
+        Left = 280
+        Top = 168
+        Width = 121
+        Height = 21
+        TabOrder = 2
+        Text = 'edtStageName'
+      end
+      object edtBirthDate: TEdit
+        Left = 280
+        Top = 272
+        Width = 121
+        Height = 21
+        TabOrder = 3
+        Text = 'edtBirthDate'
+      end
+      object edtID: TEdit
+        Left = 280
+        Top = 320
+        Width = 121
+        Height = 21
+        TabOrder = 4
+        Text = 'edtID'
+      end
+      object edtTelephoneNumber: TEdit
+        Left = 280
+        Top = 368
+        Width = 121
+        Height = 21
+        TabOrder = 5
+        Text = 'edtTelephoneNumber'
+      end
+      object btnDone: TButton
+        Left = 305
+        Top = 416
+        Width = 75
+        Height = 25
+        Caption = 'btnDone'
+        TabOrder = 6
+      end
+      object cmbStance: TComboBox
+        Left = 280
+        Top = 224
+        Width = 121
+        Height = 21
+        ItemIndex = 0
+        TabOrder = 7
+        Text = 'Regular'
+        Items.Strings = (
+          'Regular'
+          'Goofy')
+      end
+      object btnHomeRegister: TButton
+        Left = 616
+        Top = 400
+        Width = 97
+        Height = 77
+        Caption = 'btnHomeRegister'
+        TabOrder = 8
+      end
+    end
+    object TabSheet4: TTabSheet
+      Caption = 'Competitor'
+      ImageIndex = 3
+      object tblCompetitor: TLabel
+        Left = 304
+        Top = 24
+        Width = 65
+        Height = 13
+        Caption = 'tblCompetitor'
+      end
+      object DBGrid1: TDBGrid
+        Left = 32
+        Top = 72
+        Width = 657
+        Height = 297
+        TabOrder = 0
+        TitleFont.Charset = DEFAULT_CHARSET
+        TitleFont.Color = clWindowText
+        TitleFont.Height = -11
+        TitleFont.Name = 'Tahoma'
+        TitleFont.Style = []
+      end
+      object btnShow3: TButton
+        Left = 320
+        Top = 392
+        Width = 75
+        Height = 25
+        Caption = 'btnShow3'
+        TabOrder = 1
+      end
+      object btnCompHome: TButton
+        Left = 608
+        Top = 392
+        Width = 75
+        Height = 25
+        Caption = 'btnCompHome'
+        TabOrder = 2
+      end
+    end
+    object TabSheet5: TTabSheet
+      Caption = 'Worker'
+      ImageIndex = 4
+      object tblWorker: TLabel
+        Left = 320
+        Top = 32
+        Width = 47
+        Height = 13
+        Caption = 'tblWorker'
+      end
+      object rgbMany: TRadioGroup
+        Left = 272
+        Top = 96
+        Width = 185
+        Height = 265
+        Caption = 'rgbMany'
+        Items.Strings = (
+          'Competitors'
+          'Remove'
+          'Play')
+        TabOrder = 0
+      end
+      object btnGo: TButton
+        Left = 320
+        Top = 392
+        Width = 75
+        Height = 25
+        Caption = 'btnGo'
+        TabOrder = 1
+      end
+    end
+    object TabSheet6: TTabSheet
+      Caption = 'Play'
+      ImageIndex = 5
+      object lblPlay: TLabel
+        Left = 336
+        Top = 16
+        Width = 30
+        Height = 13
+        Caption = 'lblPlay'
+      end
+      object lblPlayer1: TLabel
+        Left = 80
+        Top = 64
+        Width = 46
+        Height = 13
+        Caption = 'lblPlayer1'
+      end
+      object lblPlayer2: TLabel
+        Left = 488
+        Top = 64
+        Width = 46
+        Height = 13
+        Caption = 'lblPlayer2'
+      end
+      object redOutputOne: TRichEdit
+        Left = 80
+        Top = 96
+        Width = 185
+        Height = 257
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 0
+        Zoom = 100
+      end
+      object redOutputTwo: TRichEdit
+        Left = 488
+        Top = 96
+        Width = 185
+        Height = 257
+        Font.Charset = ANSI_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 1
+        Zoom = 100
+      end
+      object btnDisplay: TButton
+        Left = 336
+        Top = 368
+        Width = 75
+        Height = 25
+        Caption = 'btnDisplay'
+        TabOrder = 2
+      end
+      object btnPlayHome: TButton
+        Left = 598
+        Top = 424
+        Width = 75
+        Height = 25
+        Caption = 'btnPlayHome'
+        TabOrder = 3
+      end
+    end
+  end
+end

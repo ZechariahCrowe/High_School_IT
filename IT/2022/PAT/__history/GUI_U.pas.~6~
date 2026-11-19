@@ -1,0 +1,73 @@
+unit GUI_U;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.ExtCtrls, Vcl.ComCtrls,
+  Data.DB, Vcl.Grids, Vcl.DBGrids, Vcl.Imaging.jpeg, Vcl.Imaging.pngimage;
+
+type
+  TForm1 = class(TForm)
+    pgcGUI: TPageControl;
+    TabSheet1: TTabSheet;
+    TabSheet2: TTabSheet;
+    TabSheet3: TTabSheet;
+    TabSheet4: TTabSheet;
+    TabSheet5: TTabSheet;
+    tblHomePage: TLabel;
+    btnNext: TButton;
+    rgbChoose: TRadioGroup;
+    edtUsername: TEdit;
+    edtPassword: TEdit;
+    tblUser: TLabel;
+    tblPass: TLabel;
+    tblRegister: TLabel;
+    tblSpectator: TLabel;
+    tdgScores: TDBGrid;
+    tdgComp: TDBGrid;
+    tblScore: TLabel;
+    tblComp: TLabel;
+    btnShowComp: TButton;
+    btnShowScore: TButton;
+    tblRegist: TLabel;
+    edtName: TEdit;
+    edtSurname: TEdit;
+    edtStageName: TEdit;
+    edtBirthDate: TEdit;
+    edtID: TEdit;
+    edtTelephoneNumber: TEdit;
+    btnDone: TButton;
+    tblCompetitor: TLabel;
+    DBGrid1: TDBGrid;
+    btnShow3: TButton;
+    tblWorker: TLabel;
+    rgbMany: TRadioGroup;
+    btnGo: TButton;
+    imgHomePage: TImage;
+    cmbStance: TComboBox;
+    btnHomeRegister: TButton;
+    btnCompHome: TButton;
+    btnSpecHome: TButton;
+    TabSheet6: TTabSheet;
+    RichEdit1: TRichEdit;
+    lblPlay: TLabel;
+    RichEdit2: TRichEdit;
+    lblPlayer1: TLabel;
+    lblPlayer2: TLabel;
+    btnDisplay: TButton;
+    btnPlayHome: TButton;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Form1: TForm1;
+
+implementation
+
+{$R *.dfm}
+
+end.
