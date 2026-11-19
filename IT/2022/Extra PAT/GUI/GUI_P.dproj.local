@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899/12/30 00:00:00.000.988,=C:\Users\Crowe Home\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.633,F:\IT\2022\PAT\GUI_P.dproj=C:\Users\Crowe Home\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.165,F:\IT\2022\PAT\GUI_U.dfm=C:\Users\Crowe Home\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.339,F:\IT\GUI_PAT_New\Register.txt=F:\IT\GUI_PAT_New\New1.txt</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.165,F:\IT\2022\PAT\GUI_U.pas=C:\Users\Crowe Home\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.651,=F:\IT\GUI_PAT_New\New1.txt</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.745,=F:\IT\GUI_PAT_New\New1.txt</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.828,F:\IT\GUI_PAT_New\Login.txt=F:\IT\GUI_PAT_New\New1.txt</Transaction>
+  </Transactions>
+</BorlandProject>

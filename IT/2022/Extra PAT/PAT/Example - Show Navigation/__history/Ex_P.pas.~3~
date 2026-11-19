@@ -1,0 +1,110 @@
+unit Ex_P;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ComCtrls, Vcl.StdCtrls,
+  Vcl.Imaging.pngimage, Vcl.ExtCtrls, Vcl.WinXPickers, Vcl.Imaging.jpeg;
+
+type
+  TForm1 = class(TForm)
+    pgcPAT: TPageControl;
+    TabSheet1: TTabSheet;
+    tshEncryption: TTabSheet;
+    tshDecryption: TTabSheet;
+    Image1: TImage;
+    Button1: TButton;
+    Image2: TImage;
+    Image3: TImage;
+    Panel1: TPanel;
+    CheckBox1: TCheckBox;
+    grpEnct: TGroupBox;
+    memEncr: TMemo;
+    btnNext1: TButton;
+    Image5: TImage;
+    Image4: TImage;
+    Panel2: TPanel;
+    rgpTypeInput: TRadioGroup;
+    edtEncrypt: TEdit;
+    btnRead: TButton;
+    TabSheet2: TTabSheet;
+    Image6: TImage;
+    GroupBox1: TGroupBox;
+    Button2: TButton;
+    procedure Image2Click(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
+    procedure Button1Click(Sender: TObject);
+    procedure Image3Click(Sender: TObject);
+    procedure CheckBox1Click(Sender: TObject);
+    procedure btnNext1Click(Sender: TObject);
+    procedure rgpTypeInputClick(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Form1: TForm1;
+  sLine: string;
+
+implementation
+
+{$R *.dfm}
+
+procedure TForm1.Button1Click(Sender: TObject);
+begin
+  pgcPAT.ActivePageIndex := 2;
+end;
+
+procedure TForm1.btnNext1Click(Sender: TObject);
+begin
+  grpEnct.Visible := false;
+end;
+
+procedure TForm1.CheckBox1Click(Sender: TObject);
+begin
+  grpEnct.Visible := true;
+end;
+
+procedure TForm1.FormCreate(Sender: TObject);
+begin
+  pgcPAT.ActivePageIndex := 1;
+  grpEnct.Visible := false;
+  edtEncrypt.Visible := false;
+  btnRead.Visible := false;
+end;
+
+procedure TForm1.Image2Click(Sender: TObject);
+begin
+  pgcPAT.ActivePageIndex := 1;
+end;
+
+procedure TForm1.Image3Click(Sender: TObject);
+begin
+  pgcPAT.ActivePageIndex := 0;
+end;
+
+procedure TForm1.rgpTypeInputClick(Sender: TObject);
+var
+  tFile: TextFile;
+  iCnt: integer;
+  iNum: integer;
+  I: integer;
+  sEncrypt: string;
+begin
+  if rgpTypeInput.ItemIndex = 0 then
+  begin
+
+    edtEncrypt.Visible := true;
+    edtEncrypt.SetFocus;
+    btnRead.Visible := true;
+  end
+  else
+  begin
+  end;
+end;
+
+end.
